@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Study Buddy</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+       <header id="header">
+    <h1> Study Buddy </h1>
+    <p class="subtitles">Learn Smarter, Together</p>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#join">Join</a>
+        <a href="#contact">Contact</a>
+    </nav>
+   </header>
+   <main>
+    <article>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Find your perfect study partner</h1>
+                <p>Connect. Learn. Stay motivated - together.</p>
+                <a href="#join" class="btn">Join Now</a>
+            </div>
+        </section>
+        </article>
+        <article>
+        <section id="features">
+          <h2>Why StudyBuddy?</h2>
+          <div class="features-container">
+            <div class="feature-card">
+                <h3>Smart Matching</h3>
+                <p>Find partners who share your study goals and pace.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Stay Accountable</h3>
+                <p>Set goals, track sessions, and stay consistent together.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Community Support</h3>
+                <p>Join our global network of motivated learners.</p>
+            </div>
+          </div>
+        </section>
+        </article>
+        <article>
+        <section id="join" class="join-section">
+            <h2>Join StudyBuddy</h2>
+            <div class="form-card">
+              <form>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          
+                <label>Study Preferences</label>
+                <div class="checkbox-group">
+                  <label><input type="checkbox" name="pref" value="morning"> Morning Study</label>
+                  <label><input type="checkbox" name="pref" value="group"> Group Discussions</label>
+                  <label><input type="checkbox" name="pref" value="quiet"> Quiet Sessions</label>
+                </div>
+          
+                <label>Study Partner Type</label>
+                <div class="radio-group">
+                  <label><input type="radio" name="partner" value="same" required> Same Subject</label>
+                  <label><input type="radio" name="partner" value="any"> Any Subject</label>
+                </div>
+          
+                <label for="subject">Main Subject</label>
+                <select id="subject" name="subject">
+                  <option value="">Select subject</option>
+                  <option>Mathematics</option>
+                  <option>Computer Science</option>
+                  <option>Physics</option>
+                  <option>English</option>
+                </select>
+          
+                <label for="about">Tell us about yourself</label>
+                <textarea id="about" name="about" rows="4" placeholder="Your study goals..."></textarea>
+          
+                <button type="submit" class="btn">Join Now</button>
+              </form>
+            </div>
+          </section>
+          </article>
+          </main>
+    </body>
+</html>

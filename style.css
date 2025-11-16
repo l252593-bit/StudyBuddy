@@ -1,0 +1,177 @@
+body{
+    background-color:#d0cef5;
+    font-family:'Trebuchet MS',sans-serif;
+    margin: 0;
+    padding: 0;
+}
+#header {
+    position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.35); 
+  color: white;
+  text-align: center;
+  z-index: 10;
+  backdrop-filter: blur(6px); 
+}
+.subtitles{
+    color: #eee6ee;
+    font-style: italic;
+}
+nav {
+    margin-top: 0.5rem;
+  }
+nav a{
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+nav a:hover{
+    color: #facc15;
+}     
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 1rem;
+    background: url("assets/study-bg.jpg") center/cover no-repeat;
+  }
+.hero-content{
+    max-width: 600px;
+}
+.btn{
+    display: inline-block;
+    background-color: #3b82f6;
+    color: white;
+    padding: 0.8rem  1.6rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn:hover{
+    background-color: #facc15;
+    color: black;
+    transform: scale(1.05);
+}
+#features{
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #f9f9ff;
+}
+.features-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    justify-items: center;
+    margin-top: 2rem;
+}
+.feature-card{
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 2rem;
+    width: 280px;
+    transition: transform 0.3s ease;
+}
+.feature-card:hover{
+    transform: translateY(-8px);
+}
+.join-section {
+    background: linear-gradient(135deg, #68749a, #2a5282);
+    padding: 5rem 1rem;
+    text-align: center;
+    color: white;
+  }
+  
+  .form-card {
+    background: rgba(73, 92, 121, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    width: 90%;
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: left;
+    color: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  }
+  .form-card:hover{
+    border-color: rgba(255,255,255,0.9);
+    box-shadow: 0 15px 55px rgba(0, 0, 0, 0.85);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+  }
+  
+  form label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #f1f1f1;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: none;
+    border-radius: 8px;
+    margin-top: 0.3rem;
+    background-color: rgba(36, 8, 15, 0.2);
+    color: white;
+  }
+  
+  input::placeholder, textarea::placeholder {
+    color: #ddd;
+  }
+  
+  .checkbox-group, .radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+  }
+  .checkbox-group label,
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-direction: row;
+    direction: rtl;
+}
+
+  button.btn {
+    width: 100%;
+    margin-top: 1.5rem;
+    cursor: pointer;
+    background-color: #3f3748;
+    color: #9696ea;
+  }
+  @media(max-width: 900px){
+    .features-container{
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media(max-width: 600px){
+    .features-container{
+      grid-template-columns: 1fr;
+    }
+    h1{
+      font-size: 1.5rem;
+    }
+    .form-card{
+      width: 95%;
+    }
+  }
+  
